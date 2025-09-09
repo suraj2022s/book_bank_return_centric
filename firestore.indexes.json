@@ -1,0 +1,12 @@
+
+{
+  "indexes": [
+    { "collectionGroup": "loans", "queryScope": "COLLECTION", "fields": [
+      { "fieldPath": "status", "order": "ASCENDING" }, { "fieldPath": "student_email", "order": "ASCENDING" } ] },
+    { "collectionGroup": "loans", "queryScope": "COLLECTION", "fields": [
+      { "fieldPath": "status", "order": "ASCENDING" }, { "fieldPath": "book_title", "order": "ASCENDING" } ] },
+    { "collectionGroup": "loans", "queryScope": "COLLECTION", "fields": [
+      { "fieldPath": "status", "order": "ASCENDING" }, { "fieldPath": "due_at", "order": "ASCENDING" } ] }
+  ],
+  "fieldOverrides": []
+}

@@ -1,0 +1,12 @@
+# Node / build
+node_modules/
+web/dist/
+functions/lib/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env files
+web/.env

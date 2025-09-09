@@ -1,0 +1,30 @@
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function hasRole(role) {
+      return request.auth != null && role in request.auth.token.roles;
+    }
+
+    match /loans/{id} {
+      allow read: if hasRole("admin") || hasRole("clerk");
+      allow write: if false;
+    }
+
+    match /emails/{id} {
+      allow read: if hasRole("admin") || hasRole("clerk");
+      allow write: if false;
+    }
+
+    match /imports/{id} {
+      allow read: if hasRole("admin");
+      allow write: if false;
+    }
+
+    match /events/{id} {
+      allow read: if hasRole("admin");
+      allow write: if false;
+    }
+  }
+}
